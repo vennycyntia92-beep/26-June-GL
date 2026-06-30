@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\MII\\Creatio\\VenTraining\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\UsrYachts\\Files\\UsrYachts.csproj": {}
+  },
+  "projects": {
+    "D:\\MII\\Creatio\\VenTraining\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\UsrYachts\\Files\\UsrYachts.csproj": {
+      "version": "8.3.4.2753",
+      "restore": {
+        "projectUniqueName": "D:\\MII\\Creatio\\VenTraining\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\UsrYachts\\Files\\UsrYachts.csproj",
+        "projectName": "UsrYachts",
+        "projectPath": "D:\\MII\\Creatio\\VenTraining\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\UsrYachts\\Files\\UsrYachts.csproj",
+        "packagesPath": "C:\\WINDOWS\\TEMP\\1\\IIS APPPOOL_VenTraining\\Default\\dotnet\\.nuget\\packages\\",
+        "outputPath": "D:\\MII\\Creatio\\VenTraining\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\UsrYachts\\Files\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\WINDOWS\\TEMP\\1\\IIS APPPOOL_VenTraining\\Default\\dotnet\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "framework": "net472",
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net472": {
+          "framework": "net472",
+          "targetAlias": "net472",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\Bin\UsrYachts.dll
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\Bin\UsrYachts.pdb
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.csproj.AssemblyReference.cache
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.GeneratedMSBuildEditorConfig.editorconfig
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.AssemblyInfoInputs.cache
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.AssemblyInfo.cs
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.csproj.CoreCompileInputs.cache
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.dll
+D:\MII\Creatio\VenTraining\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\UsrYachts\Files\obj\Release\UsrYachts.pdb
